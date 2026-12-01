@@ -99,16 +99,7 @@ architectures is claimed. The review component is structured and PRISMA-informed
 systematic review. Database export counts were not retained during searching, and that omission is
 reported in the manuscript rather than reconstructed.
 
-## Citation
 
-If you use this material, cite the manuscript and this repository:
-
-> Illukkumbura, G. (2026). *Long Short-Term Memory Networks: A Critical Examination of Six
-> Structural Constraints*. Manuscript submitted to the International Journal of Research in
-> Computing.
-
-The versioned record is the `v1.0.0` tag of this repository. Citation metadata is in
-[`CITATION.cff`](CITATION.cff).
 
 ## Licence
 
