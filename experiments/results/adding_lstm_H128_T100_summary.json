@@ -1,0 +1,24 @@
+{
+  "task": "adding",
+  "model": "lstm",
+  "hidden": 128,
+  "seq_len": 100,
+  "seeds": 3,
+  "epochs": 40,
+  "metric": "mse",
+  "mean": 0.05978207060943047,
+  "sd": 0.0858834221942979,
+  "min": 0.0004412345066666603,
+  "max": 0.15826354217529298,
+  "global_accuracy_mean": 0.05978207060943047,
+  "global_accuracy_sd": 0.0858834221942979,
+  "total_params": 67713,
+  "recurrent_params": 67584,
+  "runtime_seconds_total": 269.66182041168213,
+  "environment": {
+    "python": "3.12.9",
+    "torch": "2.8.0+cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_threads": 4
+  }
+}

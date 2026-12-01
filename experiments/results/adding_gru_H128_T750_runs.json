@@ -1,0 +1,18 @@
+[
+  {
+    "task": "adding",
+    "model": "gru",
+    "hidden": 128,
+    "seed": 1,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.02,
+    "train_size": 3000,
+    "test_size": 1000,
+    "seq_len": 750,
+    "total_params": 50817,
+    "recurrent_params": 50688,
+    "runtime_seconds": 1029.4940359592438,
+    "mse": 0.002240497648715973
+  }
+]

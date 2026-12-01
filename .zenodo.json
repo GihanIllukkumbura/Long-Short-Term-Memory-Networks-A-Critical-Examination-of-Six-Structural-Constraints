@@ -1,0 +1,28 @@
+{
+  "title": "Long Short-Term Memory Networks: A Critical Examination of Six Structural Constraints",
+  "upload_type": "software",
+  "description": "Manuscript, figures, experiment code, per-seed result records and logs for a severity-ranked taxonomy of six LSTM structural constraints and a reproducible CPU diagnostic of the Copy Memory and Adding Problem failures.",
+  "creators": [
+    {
+      "name": "Illukkumbura, Gihan",
+      "affiliation": ""
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "LSTM",
+    "recurrent neural networks",
+    "copy memory",
+    "adding problem",
+    "reproducibility",
+    "sequence modelling"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/GihanIllukkumbura/Long-Short-Term-Memory-Networks-A-Critical-Examination-of-Six-Structural-Constraints",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the manuscript and this repository."
+title: "Long Short-Term Memory Networks: A Critical Examination of Six Structural Constraints"
+type: software
+authors:
+  - family-names: Illukkumbura
+    given-names: Gihan
+    email: gihan@codevus.com
+repository-code: "https://github.com/GihanIllukkumbura/Long-Short-Term-Memory-Networks-A-Critical-Examination-of-Six-Structural-Constraints"
+url: "https://github.com/GihanIllukkumbura/Long-Short-Term-Memory-Networks-A-Critical-Examination-of-Six-Structural-Constraints"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - LSTM
+  - recurrent neural networks
+  - sequence modelling
+  - copy memory
+  - adding problem
+  - reproducibility

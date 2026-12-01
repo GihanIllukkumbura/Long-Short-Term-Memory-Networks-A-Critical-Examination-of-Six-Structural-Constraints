@@ -1,0 +1,26 @@
+{
+  "task": "adding",
+  "model": "gru",
+  "hidden": 128,
+  "seq_len": 750,
+  "seeds": 1,
+  "epochs": 40,
+  "metric": "mse",
+  "mean": 0.002240497648715973,
+  "sd": 0.0,
+  "min": 0.002240497648715973,
+  "max": 0.002240497648715973,
+  "global_accuracy_mean": 0.002240497648715973,
+  "global_accuracy_sd": 0.0,
+  "global_accuracy_min": 0.002240497648715973,
+  "global_accuracy_max": 0.002240497648715973,
+  "total_params": 50817,
+  "recurrent_params": 50688,
+  "runtime_seconds_total": 1029.4940359592438,
+  "environment": {
+    "python": "3.12.9",
+    "torch": "2.8.0+cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_threads": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "task": "copy",
+  "model": "transformer",
+  "hidden": 64,
+  "seq_len": 61,
+  "seeds": 5,
+  "epochs": 40,
+  "metric": "copy_recall",
+  "mean": 100.0,
+  "sd": 0.0,
+  "min": 100.0,
+  "max": 100.0,
+  "global_accuracy_mean": 100.0,
+  "global_accuracy_sd": 0.0,
+  "total_params": 68427,
+  "recurrent_params": 0,
+  "runtime_seconds_total": 1894.9474279880524,
+  "environment": {
+    "python": "3.12.9",
+    "torch": "2.8.0+cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_threads": 4
+  },
+  "global_accuracy_min": 100.0,
+  "global_accuracy_max": 100.0
+}

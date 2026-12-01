@@ -1,0 +1,40 @@
+# Word and PDF working files; only paper/ PDFs are tracked.
+*.docx
+*.pdf
+!paper/*.pdf
+
+# Rendered page images and scratch output.
+pages_*/
+__pycache__/
+*.pyc
+*.pyo
+
+# Exploratory diagnostics that are not part of the reported protocol.
+experiments/diag_*/
+experiments/diag_*.log
+experiments/results_smoke*/
+experiments/results_smoke*/**
+experiments/*.log
+!experiments/logs/*.log
+
+# Downloaded originals and local working text.
+download-file*.docx
+manA.txt
+manB.txt
+clean_body.txt
+*.tmp
+
+# Local manuscript-build and scratch files (not part of the public record).
+build_manuscript.py
+build_response.py
+apply_clean.py
+fix_superscripts.py
+make_tracked_final.py
+to_pdf.py
+query_zenodo.py
+page_*.png
+pages_*/
+figures_revised/
+response_dump.txt
+tablesA.txt
+

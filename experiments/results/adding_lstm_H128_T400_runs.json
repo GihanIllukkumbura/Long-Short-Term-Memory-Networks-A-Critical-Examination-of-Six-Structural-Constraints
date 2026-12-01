@@ -1,0 +1,50 @@
+[
+  {
+    "task": "adding",
+    "model": "lstm",
+    "hidden": 128,
+    "seed": 1,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.02,
+    "train_size": 3000,
+    "test_size": 1000,
+    "seq_len": 400,
+    "total_params": 67713,
+    "recurrent_params": 67584,
+    "runtime_seconds": 2496.73797416687,
+    "mse": 0.1644418830871582
+  },
+  {
+    "task": "adding",
+    "model": "lstm",
+    "hidden": 128,
+    "seed": 2,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.02,
+    "train_size": 3000,
+    "test_size": 1000,
+    "seq_len": 400,
+    "total_params": 67713,
+    "recurrent_params": 67584,
+    "runtime_seconds": 1567.7237272262573,
+    "mse": 0.17079872131347656
+  },
+  {
+    "task": "adding",
+    "model": "lstm",
+    "hidden": 128,
+    "seed": 3,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.02,
+    "train_size": 3000,
+    "test_size": 1000,
+    "seq_len": 400,
+    "total_params": 67713,
+    "recurrent_params": 67584,
+    "runtime_seconds": 1646.1617000102997,
+    "mse": 0.16724274444580078
+  }
+]
