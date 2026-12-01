@@ -115,6 +115,5 @@ The versioned record is the `v1.0.0` tag of this repository. Citation metadata i
 The code is released under the MIT licence ([`LICENSE`](LICENSE)). The manuscript text and figures
 are released under CC BY 4.0.
 
-## Contact
 
-Gihan Illukkumbura — gihan@codevus.com
+
