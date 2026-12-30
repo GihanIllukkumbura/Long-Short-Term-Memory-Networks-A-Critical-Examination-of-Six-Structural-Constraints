@@ -1,12 +1,20 @@
 # Long Short-Term Memory Networks: A Critical Examination of Six Structural Constraints
 
 This repository is the public record for the manuscript *Long Short-Term Memory Networks: A
-Critical Examination of Six Structural Constraints*. It contains the manuscript PDF, all figures,
+Critical Examination of Six Structural Constraints*. It contains all eleven revised figures and their source code,
 the experiment code, the per-seed result records, the console logs and the search protocol.
 
 The paper presents a severity-ranked, provenance-aware taxonomy of six LSTM constraints and a
 reproducible CPU diagnostic of two failures that are often described only qualitatively: the
 Copy Memory task and the Adding Problem.
+
+## Revised review (v1.1.0)
+
+The review identified 22 primary studies and 25 supporting references. L4 was rated Critical, L1 Significant and L3 Moderate. Evidence was insufficient to rate L2, L5 and L6. The metric illusion (L4) is an evaluation risk across architectures. Near-chance recall after doubling LSTM width leaves the cause unresolved.
+
+In Wallace et al. [23], the fall from 89.49% to 0.03% was measured on entailment examples only. These are accuracy values. They do not establish targeted attack success or satisfy C5. The published Long Range Arena scores compare S4 with the Transformer only.
+
+For long-context retrieval, memory-augmented or state-space alternatives may warrant testing if task-specific retrieval falls short. High-stakes accountability calls for models with validated attribution methods.
 
 ## Key findings
 
@@ -51,7 +59,6 @@ Full tables, including ranges and per-seed values, are in [`RESULTS.md`](RESULTS
 ## Repository layout
 
 ```
-paper/                  Manuscript (PDF)
 figures/                Manuscript figures 1–11
 experiments/
   models.py             LSTM, GRU, TCN and Transformer definitions
@@ -71,12 +78,15 @@ RESULTS.md              Generated result tables and interpretation
 CITATION.cff            Citation metadata
 ```
 
+Run `python experiments/make_figures.py` from the repository root to regenerate all 11 figures at 600 dpi. Figures 7 and 8 read `data/summary.csv`. Figure 11 uses the published point estimates in Table 8. Run `python build_repo_assets.py` after new diagnostics to refresh the summary tables before plotting.
+
 ## Reproducing the diagnostics
 
 ```powershell
 cd experiments
 pip install -r requirements.txt
 .\run_all.ps1
+python ../build_repo_assets.py
 python make_figures.py
 ```
 

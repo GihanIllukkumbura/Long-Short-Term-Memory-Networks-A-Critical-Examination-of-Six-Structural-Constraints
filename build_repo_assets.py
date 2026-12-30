@@ -77,6 +77,8 @@ with (DATA / "per_seed.csv").open("w", newline="", encoding="utf-8") as fh:
 
 
 def pm(s, key="mean", sd="sd", lo="min", hi="max", digits=2):
+    if s['seeds'] == 1:
+        return f"{s[key]:.{digits}f} (single run)"
     return f"{s[key]:.{digits}f} ± {s[sd]:.{digits}f} ({s[lo]:.{digits}f}–{s[hi]:.{digits}f})"
 
 
@@ -87,7 +89,8 @@ def gpm(s, digits=2):
 
 lines = []
 lines.append("# Results\n")
-lines.append("All values below are generated from the per-seed records in `experiments/results/` "
+lines.append('The review identified 22 primary studies and 25 supporting references. L4 was rated Critical, L1 Significant and L3 Moderate. Evidence was insufficient to rate L2, L5 and L6. The metric illusion (L4) is an evaluation risk across architectures. Near-chance recall after doubling LSTM width leaves the cause unresolved.\n\nIn Wallace et al. [23], the fall from 89.49% to 0.03% was measured on entailment examples only. These are accuracy values. They do not establish targeted attack success or satisfy C5. The published Long Range Arena scores compare S4 with the Transformer only.\n')
+lines.append("The diagnostic tables below are generated from the per-seed records in `experiments/results/` "
              "by `build_repo_assets.py`. Global accuracy and copy-segment recall are separate metrics; "
              "the null model for Copy Memory is 51/61 = 83.6% global accuracy with 0% recall. "
              "The constant-output baseline for the Adding Problem is 1/6 ≈ 0.167 MSE.\n")

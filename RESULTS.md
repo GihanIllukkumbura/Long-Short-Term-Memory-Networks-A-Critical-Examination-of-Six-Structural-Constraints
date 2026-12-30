@@ -1,6 +1,10 @@
 # Results
 
-All values below are generated from the per-seed records in `experiments/results/` by `build_repo_assets.py`. Global accuracy and copy-segment recall are separate metrics; the null model for Copy Memory is 51/61 = 83.6% global accuracy with 0% recall. The constant-output baseline for the Adding Problem is 1/6 ≈ 0.167 MSE.
+The review identified 22 primary studies and 25 supporting references. L4 was rated Critical, L1 Significant and L3 Moderate. Evidence was insufficient to rate L2, L5 and L6. The metric illusion (L4) is an evaluation risk across architectures. Near-chance recall after doubling LSTM width leaves the cause unresolved.
+
+In Wallace et al. [23], the fall from 89.49% to 0.03% was measured on entailment examples only. These are accuracy values. They do not establish targeted attack success or satisfy C5. The published Long Range Arena scores compare S4 with the Transformer only.
+
+The diagnostic tables below are generated from the per-seed records in `experiments/results/` by `build_repo_assets.py`. Global accuracy and copy-segment recall are separate metrics; the null model for Copy Memory is 51/61 = 83.6% global accuracy with 0% recall. The constant-output baseline for the Adding Problem is 1/6 ≈ 0.167 MSE.
 
 ## Environment
 
@@ -28,8 +32,8 @@ The null model scores 83.6% global accuracy with 0% recall. Both recurrent model
 | 100 | LSTM (H=128) | 3 | 0.0598 ± 0.0859 (0.0004–0.1583) |
 | 200 | LSTM (H=128) | 3 | 0.1122 ± 0.0901 (0.0085–0.1711) |
 | 400 | LSTM (H=128) | 3 | 0.1675 ± 0.0032 (0.1644–0.1708) |
-| 750 | LSTM (H=128) | 1 | 0.1618 ± 0.0000 (0.1618–0.1618) |
-| 750 | GRU (H=128) | 1 | 0.0022 ± 0.0000 (0.0022–0.0022) |
+| 750 | LSTM (H=128) | 1 | 0.1618 (single run) |
+| 750 | GRU (H=128) | 1 | 0.0022 (single run) |
 
 The LSTM solves T = 50 (MSE 0.0012) but degrades sharply with length. At T = 400 the mean (0.1675) is at the constant-output baseline (0.1667), and the single T = 750 run is 0.1618. The spread at T = 100 and T = 200 shows that intermediate-length success is seed-dependent. A GRU with the same budget reaches 0.0022 at T = 750, so the long-length LSTM failure is not explained by the CPU budget alone; it is specific to this LSTM configuration.
 
